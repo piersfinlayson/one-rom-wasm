@@ -5,7 +5,7 @@
     "Piers Finlayson <piers@piers.rocks>"
   ],
   "description": "One ROM Supporting Tooling Web Assembly Implementation",
-  "version": "0.6.3-dev+925719d",
+  "version": "0.6.4-dev+05b8f01",
   "license": "MIT",
   "repository": {
     "type": "git",
