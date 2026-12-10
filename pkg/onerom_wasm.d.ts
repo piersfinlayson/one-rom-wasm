@@ -877,6 +877,11 @@ export function supported_chip_types(): string[];
 export function supports_board_size(version: string, board_size: string): boolean;
 
 /**
+ * Whether firmware `version` supports a boot slot.
+ */
+export function supports_boot_slot(version: string): boolean;
+
+/**
  * Whether firmware `version` supports reserved pins.
  */
 export function supports_reserved_pins(version: string): boolean;
@@ -948,6 +953,7 @@ export interface InitOutput {
     readonly supported_chip_type_aliases: () => [number, number];
     readonly supported_chip_types: () => [number, number];
     readonly supports_board_size: (a: number, b: number, c: number, d: number) => [number, number, number];
+    readonly supports_boot_slot: (a: number, b: number) => [number, number, number];
     readonly supports_reserved_pins: (a: number, b: number) => [number, number, number];
     readonly supports_standby: (a: number, b: number) => [number, number, number];
     readonly valueprettypair_pretty: (a: number) => [number, number];
@@ -968,8 +974,8 @@ export interface InitOutput {
     readonly wasmloaded_files: (a: number) => [number, number];
     readonly wasmloaded_problems: (a: number) => [number, number];
     readonly wasmloaded_version: (a: number) => [number, number];
-    readonly wasm_bindgen_d0cceb78ed04714a___convert__closures_____invoke___js_sys_67362eb6f82f5d9b___Function_fn_wasm_bindgen_d0cceb78ed04714a___JsValue_____wasm_bindgen_d0cceb78ed04714a___sys__Undefined___js_sys_67362eb6f82f5d9b___Function_fn_wasm_bindgen_d0cceb78ed04714a___JsValue_____wasm_bindgen_d0cceb78ed04714a___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
-    readonly wasm_bindgen_d0cceb78ed04714a___convert__closures_____invoke___wasm_bindgen_d0cceb78ed04714a___JsValue__core_37ee0ce0c4cd57d5___result__Result_____wasm_bindgen_d0cceb78ed04714a___JsError___true_: (a: number, b: number, c: any) => [number, number];
+    readonly wasm_bindgen_5250fd6ed7aeca90___convert__closures_____invoke___js_sys_13acf5cb523d87e1___Function_fn_wasm_bindgen_5250fd6ed7aeca90___JsValue_____wasm_bindgen_5250fd6ed7aeca90___sys__Undefined___js_sys_13acf5cb523d87e1___Function_fn_wasm_bindgen_5250fd6ed7aeca90___JsValue_____wasm_bindgen_5250fd6ed7aeca90___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
+    readonly wasm_bindgen_5250fd6ed7aeca90___convert__closures_____invoke___wasm_bindgen_5250fd6ed7aeca90___JsValue__core_6a51abefd5362b2___result__Result_____wasm_bindgen_5250fd6ed7aeca90___JsError___true_: (a: number, b: number, c: any) => [number, number];
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_free: (a: number, b: number, c: number) => void;
