@@ -15,10 +15,10 @@ name = "onerom_wasm"
 path = "src/lib.rs"
 
 [dependencies]
-onerom-app = { version = "0.5.0" }
+onerom-app = { version = "0.5.1" }
 onerom-config = { version = "0.7.2" }
-onerom-gen = { version = "0.10.0" }
-onerom-metadata = { version = "0.4.0" }
+onerom-gen = { version = "0.10.1" }
+onerom-metadata = { version = "0.4.1" }
 onerom-fw-parser = { version = "0.11.0", default-features = false }
 onerom-lab-parser = { version = "0.2.0" }
 airfrog-rpc = { version="^0.1.2" }

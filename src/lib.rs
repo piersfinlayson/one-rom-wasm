@@ -1084,6 +1084,14 @@ pub fn supports_standby(version: String) -> Result<bool, JsValue> {
     Ok(OneromOverrideStates::from_raw(0, Some(version)).standby.is_some())
 }
 
+/// Whether firmware `version` supports a boot slot.
+#[wasm_bindgen]
+pub fn supports_boot_slot(version: String) -> Result<bool, JsValue> {
+    let version = FirmwareVersion::try_from_str(&version)
+        .map_err(|_| JsValue::from_str("Invalid firmware version format"))?;
+    Ok(version >= onerom_gen::MIN_BOOT_SLOT_VERSION)
+}
+
 /// The image select pins the firmware reads on `board` with `reserved`
 /// reserved, lowest bit first. Each is a config name, for example "sel_a".
 ///
