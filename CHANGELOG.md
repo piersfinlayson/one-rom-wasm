@@ -1,5 +1,7 @@
 # Changelog
 
+## v0.6.4 - Unreleased
+
 ## v0.6.3 - 2026-12-10
 
 Add `supports_boot_slot`, which returns whether a firmware version supports a
