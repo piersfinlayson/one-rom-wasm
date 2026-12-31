@@ -1,6 +1,13 @@
 # Changelog
 
-## v0.6.4 - Unreleased
+## v0.6.4 - 2026-12-31
+
+Move up to the onerom crates for firmware v0.8.3:
+- onerom-gen 0.10.2
+- onerom-metadata 0.4.2
+- onerom-fw-parser 0.11.1
+
+Support `data_slew` and `data_drive` in configs.
 
 ## v0.6.3 - 2026-12-10
 
