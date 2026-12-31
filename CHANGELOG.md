@@ -1,5 +1,7 @@
 # Changelog
 
+## v0.6.5 - Unreleased
+
 ## v0.6.4 - 2026-12-31
 
 Move up to the onerom crates for firmware v0.8.3:
