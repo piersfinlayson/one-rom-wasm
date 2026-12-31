@@ -974,8 +974,8 @@ export interface InitOutput {
     readonly wasmloaded_files: (a: number) => [number, number];
     readonly wasmloaded_problems: (a: number) => [number, number];
     readonly wasmloaded_version: (a: number) => [number, number];
-    readonly wasm_bindgen_5250fd6ed7aeca90___convert__closures_____invoke___js_sys_13acf5cb523d87e1___Function_fn_wasm_bindgen_5250fd6ed7aeca90___JsValue_____wasm_bindgen_5250fd6ed7aeca90___sys__Undefined___js_sys_13acf5cb523d87e1___Function_fn_wasm_bindgen_5250fd6ed7aeca90___JsValue_____wasm_bindgen_5250fd6ed7aeca90___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
-    readonly wasm_bindgen_5250fd6ed7aeca90___convert__closures_____invoke___wasm_bindgen_5250fd6ed7aeca90___JsValue__core_6a51abefd5362b2___result__Result_____wasm_bindgen_5250fd6ed7aeca90___JsError___true_: (a: number, b: number, c: any) => [number, number];
+    readonly wasm_bindgen_53710d6e894b4c9b___convert__closures_____invoke___js_sys_91757a9ea16e5de___Function_fn_wasm_bindgen_53710d6e894b4c9b___JsValue_____wasm_bindgen_53710d6e894b4c9b___sys__Undefined___js_sys_91757a9ea16e5de___Function_fn_wasm_bindgen_53710d6e894b4c9b___JsValue_____wasm_bindgen_53710d6e894b4c9b___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
+    readonly wasm_bindgen_53710d6e894b4c9b___convert__closures_____invoke___wasm_bindgen_53710d6e894b4c9b___JsValue__core_37adf5fa73ae8b92___result__Result_____wasm_bindgen_53710d6e894b4c9b___JsError___true_: (a: number, b: number, c: any) => [number, number];
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_free: (a: number, b: number, c: number) => void;
