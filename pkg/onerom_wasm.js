@@ -1521,12 +1521,12 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000004: function(arg0) {
-            // Cast intrinsic for `RustStruct { name: "PluginCatalog", unique_crate_identifier: "onerom-wasm-58a25664e2705695" } -> Externref`.
+            // Cast intrinsic for `RustStruct { name: "PluginCatalog", unique_crate_identifier: "onerom-wasm-1d6fe70373964cd1" } -> Externref`.
             const ret = PluginCatalog.__wrap(arg0);
             return ret;
         },
         __wbindgen_generic_0000000000000005: function(arg0) {
-            // Cast intrinsic for `RustStruct { name: "WasmLoaded", unique_crate_identifier: "onerom-wasm-58a25664e2705695" } -> Externref`.
+            // Cast intrinsic for `RustStruct { name: "WasmLoaded", unique_crate_identifier: "onerom-wasm-1d6fe70373964cd1" } -> Externref`.
             const ret = WasmLoaded.__wrap(arg0);
             return ret;
         },
